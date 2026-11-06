@@ -1,6 +1,6 @@
 {
   "name": "@lumeland/theme-simple-wiki",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Lume theme to create a wiki.",
   "keywords": [
     "lume-theme"
@@ -28,6 +28,7 @@
     "@lumeland/plugin-extract-order": "^1.0.0",
     "@lumeland/plugin-favicon": "^1.0.0",
     "@lumeland/plugin-icons": "^1.0.0",
+    "@lumeland/plugin-inline": "^1.0.0",
     "@lumeland/plugin-lightningcss": "^1.0.0",
     "@lumeland/plugin-markdown-footnotes": "^1.0.0",
     "@lumeland/plugin-multilanguage": "^1.0.0",

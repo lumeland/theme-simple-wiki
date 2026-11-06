@@ -190,6 +190,9 @@ importers:
       '@lumeland/plugin-icons':
         specifier: ^1.0.0
         version: 1.0.0(@lumeland/core@1.0.2)
+      '@lumeland/plugin-inline':
+        specifier: ^1.0.0
+        version: 1.0.0(@lumeland/core@1.0.2)
       '@lumeland/plugin-lightningcss':
         specifier: ^1.0.0
         version: 1.0.0(@lumeland/core@1.0.2)
@@ -605,6 +608,11 @@ packages:
 
   '@lumeland/plugin-icons@1.0.0':
     resolution: {integrity: sha512-mKotQvL07rxb7czrU5uyEwvl3WH8KFMcqL0CMEW9WGJuThgK760XWVWQhKbdBsgpRraKXltClsh9hkwjVqqoLA==}
+    peerDependencies:
+      '@lumeland/core': ^1.0.0
+
+  '@lumeland/plugin-inline@1.0.0':
+    resolution: {integrity: sha512-hbqJqus+tdYVb97ButZHmfvdclnRDgsDtra7HPiGdMQUgvoOn+FlFkALAtVj4gzo0fG16Q34hUzVbb8sJaKSlg==}
     peerDependencies:
       '@lumeland/core': ^1.0.0
 
@@ -1609,6 +1617,11 @@ snapshots:
   '@lumeland/plugin-icons@1.0.0(@lumeland/core@1.0.2)':
     dependencies:
       '@lumeland/core': 1.0.2
+
+  '@lumeland/plugin-inline@1.0.0(@lumeland/core@1.0.2)':
+    dependencies:
+      '@lumeland/core': 1.0.2
+      deno-std: 1.6.0
 
   '@lumeland/plugin-json@1.0.0(@lumeland/core@1.0.0)':
     dependencies:

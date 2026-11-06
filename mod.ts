@@ -12,6 +12,7 @@ import favicon, { Options as FaviconOptions } from "@lumeland/plugin-favicon";
 import icons, { Options as IconOptions } from "@lumeland/plugin-icons";
 import extractOrder from "@lumeland/plugin-extract-order";
 import multilanguage from "@lumeland/plugin-multilanguage";
+import inline from "@lumeland/plugin-inline";
 import { alert } from "@mdit/plugin-alert";
 import lumeCms from "@lumeland/plugin-cms";
 import cms from "./cms.ts";
@@ -63,6 +64,7 @@ export default function (options: Options = {}) {
       .use(extractOrder())
       .data("languages", options.languages || [])
       .use(icons(options.icons))
+      .use(inline())
       .data("layout", "layout.vto")
       .data("order", 0)
       .mergeKey("extra_head", "stringArray")
