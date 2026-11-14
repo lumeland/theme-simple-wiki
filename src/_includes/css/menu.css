@@ -150,18 +150,25 @@
     /* border-top: solid 1px var(--color-line); */
   }
   summary {
-    --marker-image: url('data:image/svg+xml;charset=utf8,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="black" viewBox="0 0 256 256"><path d="M184.49,136.49l-80,80a12,12,0,0,1-17-17L159,128,87.51,56.49a12,12,0,1,1,17-17l80,80A12,12,0,0,1,184.49,136.49Z"></path></svg>');
+    --marker-image: url('data:image/svg+xml;charset=utf8,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%2333333399" viewBox="0 0 256 256"><path d="M184.49,136.49l-80,80a12,12,0,0,1-17-17L159,128,87.51,56.49a12,12,0,1,1,17-17l80,80A12,12,0,0,1,184.49,136.49Z"></path></svg>');
     display: flex;
     padding-top: 0;
     padding-bottom: 0;
     align-items: center;
     border-radius: 0.3em;
     background-position-x: calc(100% - 8px);
+    background-position-y: center;
+    background-image: var(--marker-image);
+    background-repeat: no-repeat;
+    background-size: 12px 12px;
     padding-left: 0;
     padding-right: 2em;
+    &:hover {
+      background-color: var(--color-background);
+    }
   }
   details[open] > summary {
-    --marker-image: url('data:image/svg+xml;charset=utf8,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="black" viewBox="0 0 256 256"><path d="M216.49,104.49l-80,80a12,12,0,0,1-17,0l-80-80a12,12,0,0,1,17-17L128,159l71.51-71.52a12,12,0,0,1,17,17Z"></path></svg>');
+    --marker-image: url('data:image/svg+xml;charset=utf8,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%2333333399" viewBox="0 0 256 256"><path d="M216.49,104.49l-80,80a12,12,0,0,1-17,0l-80-80a12,12,0,0,1,17-17L128,159l71.51-71.52a12,12,0,0,1,17,17Z"></path></svg>');
   }
 
   & a,
@@ -187,6 +194,11 @@
   & summary:has(a[aria-current="page"]) {
     color: var(--color-base);
     background-color: var(--color-line);
+  }
+
+  ul a {
+    font-weight: normal;
+    padding-block: 0.5em;
   }
 
   .menu-custom {

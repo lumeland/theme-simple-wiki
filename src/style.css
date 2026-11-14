@@ -130,6 +130,11 @@ body {
     }
   }
 }
+.body > .toc {
+  @media (min-width: 1200px) {
+    display: none;
+  }
+}
 .main > .toc {
   margin: var(--row-gap-xsmall) 0;
 
