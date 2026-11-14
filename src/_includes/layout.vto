@@ -30,10 +30,12 @@
           ? "dark"
           : "light");
       document.documentElement.dataset.theme = theme;
+      document.documentElement.setAttribute("data-pf-theme", theme);
       function changeTheme() {
         theme = theme === "dark" ? "light" : "dark";
         localStorage.setItem("theme", theme);
         document.documentElement.dataset.theme = theme;
+        document.documentElement.setAttribute("data-pf-theme", theme);
       }
     </script>
   </head>

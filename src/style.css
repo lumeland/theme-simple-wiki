@@ -30,6 +30,12 @@ html {
   scrollbar-gutter: stable;
 }
 
+body {
+  /* Pagefind */
+  --pf-text: var(--color-text);
+  --pf-background: var(--color-highlight);
+}
+
 .container {
   min-height: 100vh;
   display: grid;

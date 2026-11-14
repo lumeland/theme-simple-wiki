@@ -136,7 +136,6 @@
 .menu > ul {
   list-style: none;
   margin: 0 0.5rem 0 0;
-  border-top: solid 1px var(--color-line);
   padding: 1rem 0;
 
   & ul {
