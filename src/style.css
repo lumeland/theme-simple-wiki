@@ -34,6 +34,11 @@ body {
   /* Pagefind */
   --pf-text: var(--color-text);
   --pf-background: var(--color-highlight);
+  --pf-border: var(--color-line);
+  --pf-border-focus: var(--color-primary);
+  --pf-outline-focus: var(--color-primary);
+  --pf-border-radius: var(--border-radius);
+  --pf-font: var(--font-family-ui);
 }
 
 .container {
@@ -159,15 +164,6 @@ body {
   display: flex;
   align-items: center;
   column-gap: 0.5rem;
-
-  .search {
-    flex: 1 1 auto;
-  }
-
-  .pagefind-ui__drawer {
-    position: absolute;
-    box-shadow: 0 10px 15px #3333;
-  }
 }
 main {
   grid-area: main;
